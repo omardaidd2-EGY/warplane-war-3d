@@ -1,10 +1,14 @@
+![Sky Falcons — 3D Aerial Combat](poster.jpg)
+
 # صقور السماء — Warplane War 3D
 
 لعبة حرب طائرات حربية 3D متطورة في المتصفح، بواجهة عربية.
 
 ## اللعب
 
-افتح ملف `index.html` في المتصفح، أو فعّل GitHub Pages من إعدادات الريبو (Settings → Pages → Deploy from a branch → main) والعب من لينك Pages.
+العب مباشرة من لينك GitHub Pages: https://omardaidd2-egy.github.io/warplane-war-3d/
+
+أو افتح ملف `index.html` في المتصفح.
 
 ## التحكم
 
